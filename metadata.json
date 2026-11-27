@@ -1,0 +1,6 @@
+{
+  "name": "GLOSSY",
+  "description": "Feel the Music, Live the Vibe. Official download destination for the GLOSSY music app by RED STRIKE ZONE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
